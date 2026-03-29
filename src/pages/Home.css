@@ -1,0 +1,169 @@
+/* 🌍 Background utama */
+body {
+  margin: 0;
+  background: linear-gradient(to bottom, #f9fafb, #eef2f7);
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+}
+
+/* 📦 Container */
+.container {
+  padding: 40px 20px;
+  max-width: 1200px;
+  margin: auto;
+  color: #1a1a1a;
+}
+
+/* 📰 Judul utama */
+h1 {
+  margin-bottom: 25px;
+  color: #0f172a;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+}
+
+/* Section title */
+.section-title {
+  margin: 40px 0 15px;
+  color: #334155;
+  font-weight: 600;
+}
+
+/* 🔍 Search + filter */
+.controls {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 25px;
+}
+
+/* Input & select */
+.search-input,
+.filter-select {
+  padding: 12px 14px;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+  background: white;
+  color: #111;
+  transition: 0.2s;
+}
+
+.search-input:focus,
+.filter-select:focus {
+  outline: none;
+  border-color: #b91c1c;
+  box-shadow: 0 0 0 3px rgba(185, 28, 28, 0.1);
+}
+
+/* 📰 Grid */
+.news-list {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+/* 🧾 Card */
+.news-card {
+  border-radius: 18px;
+  padding: 0;
+  background: white;
+  overflow: hidden;
+  border: 1px solid #f1f5f9;
+  transition: all 0.25s ease;
+}
+
+.news-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08);
+}
+
+/* 🖼️ Image */
+.news-img {
+  width: 100%;
+  height: 170px;
+  object-fit: cover;
+}
+
+/* 📄 Content dalam card */
+.news-card-content {
+  padding: 15px;
+}
+
+/* 🔤 Judul */
+.news-title {
+  text-decoration: none;
+  color: #0f172a;
+}
+
+.news-title h3 {
+  font-size: 16px;
+  margin-bottom: 8px;
+  line-height: 1.4;
+}
+
+.news-title:hover {
+  color: #b91c1c;
+}
+
+/* 📝 Deskripsi */
+.news-card p {
+  font-size: 14px;
+  color: #64748b;
+}
+
+/* 🔴 Badge */
+.premium {
+  display: inline-block;
+  margin-top: 10px;
+  background: #fee2e2;
+  color: #b91c1c;
+  padding: 5px 10px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+/* 🔢 Pagination */
+.pagination {
+  margin-top: 40px;
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  align-items: center;
+}
+
+.pagination button {
+  padding: 10px 16px;
+  border: none;
+  background: #0f172a;
+  color: white;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.pagination button:hover {
+  background: #b91c1c;
+}
+
+.pagination button:disabled {
+  background: #cbd5e1;
+  cursor: not-allowed;
+}
+
+/* 📱 Responsive */
+@media (max-width: 1024px) {
+  .news-list {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .news-list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .news-list {
+    grid-template-columns: 1fr;
+  }
+}
